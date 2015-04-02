@@ -19,10 +19,10 @@ General
 * Target: Sprint Documentation
  * Lead: 
  * Drill-down tasks:
-  * review what needs to be done
-          * review how to accomplish those things
-          * decide what additional aspects to work on and how
-          * record everything
+   * review what needs to be done
+   * review how to accomplish those things
+   * decide what additional aspects to work on and how
+   * record everything
 * Target: Complete setup of OpenShift
      Lead: 
      Drill-down tasks:
