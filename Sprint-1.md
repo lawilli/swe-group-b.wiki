@@ -17,8 +17,8 @@ In attendance:
 Sprint milestone targets and drill-down tasks:
 General
 * Target: Sprint Documentation
-     *Lead: 
-     *Drill-down tasks:
+     * Lead: 
+     * Drill-down tasks:
           * review what needs to be done
           * review how to accomplish those things
           * decide what additional aspects to work on and how
