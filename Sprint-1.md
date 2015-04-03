@@ -14,7 +14,7 @@ In attendance:
 * Larwence Williams
 * Brendon Tiszka
 
-Sprint milestone targets and drill-down tasks:
+Sprint milestone targets:
 
 General
 * Target: Sprint Documentation
