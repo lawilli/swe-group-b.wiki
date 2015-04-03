@@ -36,8 +36,8 @@ General
   * Lead: 
   * Drill-down tasks:
      * create git repo for group 
-     * generate ssh and add to git page
-     * connect to openshift
+     * generate ssh keys for each user
+     * connect to openshift for each user
      * make branches for each user
    
 Database
