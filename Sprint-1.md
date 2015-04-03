@@ -73,7 +73,7 @@ User Interface
      * figure out how many pages we need and what they are
      * figure out how pages are linked
      * figure out what data each page gets and sends
-     * decide geral design and layout for pages
+     * decide general design and layout for pages
      * document information
 
 Testing
