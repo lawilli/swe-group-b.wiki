@@ -14,6 +14,8 @@ In attendance:
 * Larwence Williams
 * Brendon Tiszka
 
+Overview: For the first sprint our main focus was setting up all of the development tools. This mainly included openshift, github, and laravel. This required a decent amount of time and effort to complete. So far we have successfully created our application with openshift with the app running on the url: http://sweworkspace-jpvc4.rhcloud.com. We also successfully set up a github page and successfully linked it with the git for openshift. And we successfully installed laravel on openshift and github. The one problem we are currently working on is getting the app to work on our individual git branches locally. Currently some of us are having trouble getting this to work so the only way to view our changes is to push to the master branch and view on the main url. This is something we are working and will fix soon. For the first sprint everybody has been mainly focused on openshift, github, and laravel and getting them to work. Everbody has been working on and contributing to that. Some other people have also made progress on some other tasks like the database work, form rendering, and documentation.
+
 Sprint milestone targets:
 
 General
