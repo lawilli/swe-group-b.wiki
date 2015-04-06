@@ -18,7 +18,7 @@ Sprint milestone targets:
 
 General
 * Target: Sprint Documentation
-  * Lead: 
+  * Lead: Jackson
   * Drill-down tasks:
      * review what needs to be done
      * review how to accomplish those things
@@ -26,7 +26,7 @@ General
      * record everything
   * Link: https://github.com/lawgorithm/swe-group-b/wiki/Sprint-1/_edit
 * Target: Complete setup of OpenShift
-  * Lead: 
+  * Lead: Jake
   * Drill-down tasks:
      * create accounts
      * create group application
@@ -35,7 +35,7 @@ General
      * clone application
   * Link: https://github.com/lawgorithm/swe-group-b/tree/master/.openshift
 * Target: Organize GIT repo
-  * Lead: 
+  * Lead: Lawrence
   * Drill-down tasks:
      * create git repo for group 
      * generate ssh keys for each user
@@ -45,20 +45,20 @@ General
    
 Database
 * Target: Finalize ERD
-  * Lead:  
+  * Lead:  Timothy, Ryan, Lawrence
   * Drill-down tasks:
      * decide what the entities will be
      * decide what entity attributes will be
      * figure out what entity relationships will be
      * compose ERD with entities, attributes, and relationships
 * Target: Creation DDL
-  * Lead: 
+  * Lead: Timothy, Ryan, Lawrence
   * Drill-down tasks:
      * identify necessary fields for insert
      * script necessary inserts
   * Link: https://github.com/lawgorithm/swe-group-b/blob/master/TAAPP.sql
 * Target: Implement DB, seed data for development
-  * Lead: 
+  * Lead: Timothy, Ryan, Lawrence
   * Drill-down tasks:
      * figure out how to get into database
      * create tables for database
@@ -67,14 +67,14 @@ Database
 
 User Interface
 * Target: Render Application form complete
-  * Lead: 
+  * Lead: Brendon
   * Drill-down tasks:
      * observe TA application
      * figure out what needs to represented from application in form and how
      * implement basic html form with application aspects
   * Link:https://github.com/lawgorithm/swe-group-b/tree/master/resources/views
 * Target: Create layout documentation for website
-  * Lead:
+  * Lead: Brendon
   * Drill-down tasks:
      * figure out how many pages we need and what they are
      * figure out how pages are linked
@@ -85,13 +85,13 @@ User Interface
 
 Testing
 * Target: Develop testing scenarios
-  * Lead: 
+  * Lead: Jackson
   * Drill-down tasks:	
      * figure out various testing scenarios
      * create wiki documenting testing scenarios
   * Link: https://github.com/lawgorithm/swe-group-b/wiki/Testing-Scenarios
 * Target: Create error checking list for application form
-  * Lead:
+  * Lead: Jackson
   * Drill-down tasks:
      * figure out what error checking is needed for each input for application form
      * create documentation with information
