@@ -81,7 +81,7 @@ User Interface
      * figure out what data each page gets and sends
      * decide general design and layout for pages
      * document information
-  * Note: Did not finish, we work on in next sprint
+  * Note: Did not finish, will work on in next sprint
 
 Testing
 * Target: Develop testing scenarios
