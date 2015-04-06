@@ -24,6 +24,7 @@ General
      * review how to accomplish those things
      * decide what additional aspects to work on and how
      * record everything
+  * Link: https://github.com/lawgorithm/swe-group-b/wiki/Sprint-1/_edit
 * Target: Complete setup of OpenShift
   * Lead: 
   * Drill-down tasks:
@@ -32,6 +33,7 @@ General
      * create public ssh keys
      * connect accounts to open shift with ssh keys
      * clone application
+  * Link: https://github.com/lawgorithm/swe-group-b/tree/master/.openshift
 * Target: Organize GIT repo
   * Lead: 
   * Drill-down tasks:
@@ -39,6 +41,7 @@ General
      * generate ssh keys for each user
      * connect to openshift for each user
      * make branches for each user
+  * Link: https://github.com/lawgorithm/swe-group-b
    
 Database
 * Target: Finalize ERD
@@ -53,12 +56,14 @@ Database
   * Drill-down tasks:
      * identify necessary fields for insert
      * script necessary inserts
+  * Link: https://github.com/lawgorithm/swe-group-b/blob/master/TAAPP.sql
 * Target: Implement DB, seed data for development
   * Lead: 
   * Drill-down tasks:
      * figure out how to get into database
      * create tables for database
      * seed dummy data in database through insert statements
+  * Link: https://github.com/lawgorithm/swe-group-b/blob/master/TAAPP.sql
 
 User Interface
 * Target: Render Application form complete
@@ -67,6 +72,7 @@ User Interface
      * observe TA application
      * figure out what needs to represented from application in form and how
      * implement basic html form with application aspects
+  * Link:https://github.com/lawgorithm/swe-group-b/tree/master/resources/views
 * Target: Create layout documentation for website
   * Lead:
   * Drill-down tasks:
@@ -75,6 +81,7 @@ User Interface
      * figure out what data each page gets and sends
      * decide general design and layout for pages
      * document information
+  * Note: Did not finish, we work on in next sprint
 
 Testing
 * Target: Develop testing scenarios
@@ -82,6 +89,7 @@ Testing
   * Drill-down tasks:	
      * figure out various testing scenarios
      * create wiki documenting testing scenarios
+  * Link: https://github.com/lawgorithm/swe-group-b/wiki/Testing-Scenarios
 * Target: Create error checking list for application form
   * Lead:
   * Drill-down tasks:
