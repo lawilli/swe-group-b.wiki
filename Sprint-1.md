@@ -24,7 +24,7 @@ General
      * review how to accomplish those things
      * decide what additional aspects to work on and how
      * record everything
-  * Link: https://github.com/lawgorithm/swe-group-b/wiki/Sprint-1/_edit
+  * Link: https://github.com/lawgorithm/swe-group-b/wiki/Sprint-1/
 * Target: Complete setup of OpenShift
   * Lead: Jake
   * Drill-down tasks:
