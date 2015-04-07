@@ -74,9 +74,9 @@ User Interface
      * observe TA application
      * figure out what needs to represented from application in form and how
      * implement basic html form with application aspects
-  * Live-Link:http://sweworkspace-jpvc4.rhcloud.com/
-  * Link:https://github.com/lawgorithm/swe-group-b/tree/master/resources/views
-  * Link:https://github.com/lawgorithm/swe-group-b/tree/master/app/Http/Controllers
+  * Live-Link: http://sweworkspace-jpvc4.rhcloud.com/
+  * Link: https://github.com/lawgorithm/swe-group-b/tree/master/resources/views
+  * Link: https://github.com/lawgorithm/swe-group-b/tree/master/app/Http/Controllers
 * Target: Create layout documentation for website
   * Lead: Brendon
   * Drill-down tasks:
@@ -85,7 +85,7 @@ User Interface
      * figure out what data each page gets and sends
      * decide general design and layout for pages
      * document information
-  * Link:https://github.com/lawgorithm/swe-group-b/wiki/Web-UI-Layout
+  * Link: https://github.com/lawgorithm/swe-group-b/wiki/Web-UI-Layout
 
 Testing
 * Target: Develop testing scenarios
