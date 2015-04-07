@@ -74,6 +74,7 @@ User Interface
      * observe TA application
      * figure out what needs to represented from application in form and how
      * implement basic html form with application aspects
+  * Live-Link:http://sweworkspace-jpvc4.rhcloud.com/
   * Link:https://github.com/lawgorithm/swe-group-b/tree/master/resources/views
   * Link:https://github.com/lawgorithm/swe-group-b/tree/master/app/Http/Controllers
 * Target: Create layout documentation for website
