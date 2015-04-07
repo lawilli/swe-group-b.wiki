@@ -86,6 +86,7 @@ User Interface
      * decide general design and layout for pages
      * document information
   * Link:https://github.com/lawgorithm/swe-group-b/wiki/Web-UI-Layout
+
 Testing
 * Target: Develop testing scenarios
   * Lead: Jackson
