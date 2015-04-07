@@ -99,7 +99,7 @@ Testing
   * Drill-down tasks:
      * figure out what error checking is needed for each input for application form
      * create documentation with information
-  * Note: did not finish, will work on in next sprint
+  * Link: https://github.com/lawgorithm/swe-group-b/wiki/Error-Checking-List
 
 Documentation
 * Target: Develop testing scenarios
