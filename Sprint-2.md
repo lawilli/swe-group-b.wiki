@@ -13,3 +13,19 @@ In attendance:
 * Jake Parham
 * Larwence Williams
 
+Sprint milestone targets:
+
+General
+* Target: 
+   
+Database
+* Target: 
+
+User Interface
+* Target: 
+
+Testing
+* Target: 
+
+Documentation
+* Target:
