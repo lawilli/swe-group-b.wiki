@@ -111,11 +111,8 @@ Testing
 
 Documentation
 * Target: Develop testing scenarios
-  * Lead: same as above
-  * Drill-down tasks: same as above
+  * same as above
 * Target: Create error checking list for application form
-  * Lead: same as above
-  * Drill-down tasks: same as above
+  * same as above
 * Target: Create layout documentation for website
-  * Lead: same as above
-  * Drill-down tasks: same as above
+  * same as above
