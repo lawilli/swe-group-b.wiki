@@ -67,9 +67,9 @@ Database
      * seed dummy data in database through insert statements
   * Link: https://github.com/lawgorithm/swe-group-b/blob/master/TAAPP.sql
   * Tim Laidlaw Hash:
-     * Initial commit:f9c5b7ce05d88e0a42a1091916e079b0fd6e8590
-     * Spelling & Comments:65fffd3481faf6e97c5b8d5adfbd58e7110f97eb
-     * Fixed Conflicts:a05e9f044b6a2a97d383b9a7dbd1d490e4e82764
+     * Initial commit: f9c5b7ce05d88e0a42a1091916e079b0fd6e8590
+     * Spelling & Comments: 65fffd3481faf6e97c5b8d5adfbd58e7110f97eb
+     * Fixed Conflicts: a05e9f044b6a2a97d383b9a7dbd1d490e4e82764
 
 User Interface
 * Target: Render Application form complete
