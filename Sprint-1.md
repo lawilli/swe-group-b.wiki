@@ -91,6 +91,7 @@ User Interface
      * decide general design and layout for pages
      * document information
   * Link: https://github.com/lawgorithm/swe-group-b/wiki/Web-UI-Layout
+  * Hash: 89164aad975f5379cfaf842eebdbb6c21d460da1
 
 Testing
 * Target: Develop testing scenarios
