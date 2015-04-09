@@ -30,8 +30,8 @@ General
 * Target: Complete setup of OpenShift
   * Lead: Jake
   * Drill-down tasks:
-     * create accounts
-     * create group application
+     * create accounts - Jake
+     * create group application - Jake
      * create public ssh keys
      * connect accounts to open shift with ssh keys
      * clone application
