@@ -27,7 +27,7 @@ General
      * decide what additional aspects to work on and how - everyone
      * record everything - everyone
   * Link: https://github.com/lawgorithm/swe-group-b/wiki/Sprint-1/
-  * Hash: 0c76d3cfe332ff60870ee7a2dacb2ae2e572877d
+  * Hash: 991da545abfc707b216531a9c173adc24bc7e404
 * Target: Complete setup of OpenShift
   * Lead: Jake
   * Drill-down tasks:
@@ -68,11 +68,7 @@ Database
      * create tables for database - Timothy
      * seed dummy data in database through insert statements - Timothy
   * Link: https://github.com/lawgorithm/swe-group-b/blob/master/TAAPP.sql
-  * Tim Laidlaw Hash:
-     * Branch: 8300e8e70f10148e6e758896c628903562416c92
-     * Initial commit: f9c5b7ce05d88e0a42a1091916e079b0fd6e8590
-     * Spelling & Comments: 65fffd3481faf6e97c5b8d5adfbd58e7110f97eb
-     * Fixed Conflicts: a05e9f044b6a2a97d383b9a7dbd1d490e4e82764
+  * Hash: a05e9f044b6a2a97d383b9a7dbd1d490e4e82764
 
 User Interface
 * Target: Render Application form complete
