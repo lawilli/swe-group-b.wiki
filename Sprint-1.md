@@ -82,6 +82,7 @@ User Interface
   * Live-Link: http://sweworkspace-jpvc4.rhcloud.com/
   * Link: https://github.com/lawgorithm/swe-group-b/tree/master/resources/views
   * Link: https://github.com/lawgorithm/swe-group-b/tree/master/app/Http/Controllers
+  * Hash: 0cbd8c2dd959b7d59042f39752019228d5fd95f2
 * Target: Create layout documentation for website
   * Lead: Brendon
   * Drill-down tasks:
