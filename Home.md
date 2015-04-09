@@ -1,5 +1,7 @@
 Welcome to the swe-group-b wiki!
 
+Deployment Link: http://sweworkspace-jpvc4.rhcloud.com
+
 Team members:
  * Jackson Nowotny
  * Ryan Iffrig
