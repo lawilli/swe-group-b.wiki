@@ -35,7 +35,7 @@ General
      * create public ssh keys
      * connect accounts to open shift with ssh keys
      * clone application
-  * Link: https://github.com/lawgorithm/swe-group-b/tree/master/.openshift
+  * Link: https://openshift.redhat.com/app/console/application/551d95a2e0b8cdd6890001a0-sweworkspace
 * Target: Organize GIT repo
   * Lead: Lawrence
   * Drill-down tasks:
