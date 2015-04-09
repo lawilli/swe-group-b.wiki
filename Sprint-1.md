@@ -27,6 +27,7 @@ General
      * decide what additional aspects to work on and how
      * record everything
   * Link: https://github.com/lawgorithm/swe-group-b/wiki/Sprint-1/
+  * Hash: 0c76d3cfe332ff60870ee7a2dacb2ae2e572877d
 * Target: Complete setup of OpenShift
   * Lead: Jake
   * Drill-down tasks:
