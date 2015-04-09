@@ -59,6 +59,7 @@ Database
      * identify necessary fields for insert
      * script necessary inserts
   * Link: https://github.com/lawgorithm/swe-group-b/blob/master/TAAPP.sql
+  * Hash: a05e9f044b6a2a97d383b9a7dbd1d490e4e82764
 * Target: Implement DB, seed data for development
   * Lead: Timothy, Ryan, Lawrence
   * Drill-down tasks:
