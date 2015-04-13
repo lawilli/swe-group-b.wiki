@@ -24,7 +24,7 @@ Database
     
 Ryan gitHash: ca21796fe11365ef1decf028d99e89c86cdde028
     
-    *Tim - Added to database seeding, adding diversity, creating seed data for relevant test cases.
+    Tim - Added to database seeding, adding diversity, creating seed data for relevant test cases.
     laidlawt_sprint2: ff13cc1724a40aece114d8002cf6ce8f92f34595
 
 User Interface
