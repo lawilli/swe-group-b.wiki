@@ -33,6 +33,9 @@ User Interface
 * Target: UI elements for admin - ranking page
    * Jackson: created ranking page
    * jn9qc_sprint2: b895e8afd3f9db7224d17123a27448615815aee5
+   * Link: view: https://github.com/lawgorithm/swe-group-b/blob/master/resources/views/rank.blade.php
+   * Link: css and js: https://github.com/lawgorithm/swe-group-b/tree/master/public
+   * Link: controller: https://github.com/lawgorithm/swe-group-b/blob/master/app/Http/Controllers/RankController.php
 
 Testing
 * Target: 
