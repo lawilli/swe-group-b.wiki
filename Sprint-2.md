@@ -45,6 +45,7 @@ User Interface
      * Accept post request from form - Brendon
      * Input validation and checking - Brendon
      * Clean up form style - Brendon
+     * Add CSRF token to form- Brendon
 
 Testing
 * Target: 
