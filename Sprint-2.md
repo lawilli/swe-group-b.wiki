@@ -30,7 +30,9 @@ Database
     laidlawt_sprint2: ff13cc1724a40aece114d8002cf6ce8f92f34595
 
 User Interface
-* Target: 
+* Target: UI elements for admin - ranking page
+   * Jackson: created ranking page
+   * jn9qc_sprint2: b895e8afd3f9db7224d17123a27448615815aee5
 
 Testing
 * Target: 
