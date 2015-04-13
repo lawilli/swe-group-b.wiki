@@ -16,10 +16,12 @@ In attendance:
 Sprint milestone targets:
 
 General
-* Target: 
+* Target: Sprint Documentation
    
 Database
-* Target: 
+* Target: Re-Initialization DML
+    *Ryan - develop queries to pull data from the application form and insert them into the database.
+    *Timothy - added more to seeding, added diversity, filling out test cases w/ seed data.
 
 User Interface
 * Target: 
