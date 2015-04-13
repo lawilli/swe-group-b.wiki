@@ -38,4 +38,5 @@ Testing
 * Target: 
 
 Documentation
-* Target:
+* Target: Update Web design page
+   * Link: https://github.com/lawgorithm/swe-group-b/wiki/Web-UI-Layout
