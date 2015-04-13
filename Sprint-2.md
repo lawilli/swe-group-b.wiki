@@ -24,13 +24,13 @@ General
 Database
 * Target: Re-Initialization DML
 
-    Ryan - develop queries to pull data from the application form and insert them into the database.
+    Ryan - Develop queries to pull data from the application form and insert them into the database.
     
     Rmixv8-sprint2: ca21796fe11365ef1decf028d99e89c86cdde028
     
-    Tim - Added to database seeding, adding diversity, creating seed data for relevant test cases.
+    Tim - Added to database seeding, adding diversity, creating seed data for relevant test cases. Work on DDL and queries.
     
-    laidlawt_sprint2: ff13cc1724a40aece114d8002cf6ce8f92f34595
+    laidlawt_sprint2: 0df5932a278f7b2e432910231bb3faea7f83727b
 
 User Interface
 * Target: UI elements for admin - ranking page
