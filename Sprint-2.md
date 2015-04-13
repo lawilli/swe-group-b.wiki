@@ -13,6 +13,9 @@ In attendance:
 * Jake Parham
 * Larwence Williams
 
+Not in attendance:
+* Brendon Tiszka (Job interview)
+
 Sprint milestone targets:
 
 General
@@ -36,6 +39,12 @@ User Interface
    * Link: view: https://github.com/lawgorithm/swe-group-b/blob/master/resources/views/rank.blade.php
    * Link: css and js: https://github.com/lawgorithm/swe-group-b/tree/master/public
    * Link: controller: https://github.com/lawgorithm/swe-group-b/blob/master/app/Http/Controllers/RankController.php
+* Target: 
+  * Lead: Brendon
+  * Drill-down tasks:
+     * Accept post request from form - Brendon
+     * Input validation and checking - Brendon
+     * Clean up form style - Brendon
 
 Testing
 * Target: 
