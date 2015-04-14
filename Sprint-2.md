@@ -39,7 +39,7 @@ User Interface
    * Link: view: https://github.com/lawgorithm/swe-group-b/blob/master/resources/views/rank.blade.php
    * Link: css and js: https://github.com/lawgorithm/swe-group-b/tree/master/public
    * Link: controller: https://github.com/lawgorithm/swe-group-b/blob/master/app/Http/Controllers/RankController.php
-* Target: 
+* Target: UI elements for basic form
   * Lead: Brendon
   * Drill-down tasks:
      * Accept post request from form - Brendon
@@ -48,7 +48,11 @@ User Interface
      * Add CSRF token to form- Brendon
 
 Testing
-* Target: 
+* Target: Add basic tests for all routes
+  * Lead: Brendon
+  * Drill-down tasks:
+     * Test Form get and post - Brendon
+     * Test Rank get - Brendon & Jackson
 
 Documentation
 * Target: Update Web design page
