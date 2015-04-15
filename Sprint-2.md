@@ -35,8 +35,14 @@ Database
 
 User Interface
 * Target: UI elements for admin - ranking page
-   * Jackson: created ranking page
+   * Lead: Jackson
    * jn9qc_sprint2 link and hash: [b895e8afd3f9db7224d17123a27448615815aee5](https://github.com/lawgorithm/swe-group-b/commit/b895e8afd3f9db7224d17123a27448615815aee5#diff-042d8d2ecffabdfb1e97adc61e6907d7)
+   * Drill-down tasks
+      * add route for rank - Jackson
+      * add controller rank - Jackson
+      * add html view for rank - Jackson
+      * add css for rank - Jackson
+      * add javascript for rank - Jackson
 * Target: UI elements for basic form
   * Lead: Brendon
   * bjt2p3_sprint2: [981a0b39713e4794d9e5cd2db1ffedf515b8a717](https://github.com/lawgorithm/swe-group-b/commit/981a0b39713e4794d9e5cd2db1ffedf515b8a717)
@@ -58,4 +64,5 @@ Testing
 
 Documentation
 * Target: Update Web design page
+   * Lead: Jackson
    * Hash Link: [74ff4bbb829c3b175e7ac0d5ec25d4a14742efd5] (https://github.com/lawgorithm/swe-group-b/wiki/Web-UI-Layout/74ff4bbb829c3b175e7ac0d5ec25d4a14742efd5)
