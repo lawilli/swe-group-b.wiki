@@ -38,7 +38,7 @@ User Interface
    * jn9qc_sprint2: b895e8afd3f9db7224d17123a27448615815aee5
    * Link: view: https://github.com/lawgorithm/swe-group-b/blob/master/resources/views/rank.blade.php
    * Link: css and js: https://github.com/lawgorithm/swe-group-b/tree/master/public
-   * Link: controller: (b895e8afd3f9db7224d17123a27448615815aee5#diff-042d8d2ecffabdfb1e97adc61e6907d7)[https://github.com/lawgorithm/swe-group-b/commit/b895e8afd3f9db7224d17123a27448615815aee5#diff-042d8d2ecffabdfb1e97adc61e6907d7]
+   * Link: controller: [b895e8afd3f9db7224d17123a27448615815aee5#diff-042d8d2ecffabdfb1e97adc61e6907d7](https://github.com/lawgorithm/swe-group-b/commit/b895e8afd3f9db7224d17123a27448615815aee5#diff-042d8d2ecffabdfb1e97adc61e6907d7)
 * Target: UI elements for basic form
   * Lead: Brendon
   * bjt2p3_sprint2: [981a0b39713e4794d9e5cd2db1ffedf515b8a717](https://github.com/lawgorithm/swe-group-b/commit/981a0b39713e4794d9e5cd2db1ffedf515b8a717)
