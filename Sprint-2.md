@@ -41,19 +41,17 @@ User Interface
    * Link: controller: https://github.com/lawgorithm/swe-group-b/blob/master/app/Http/Controllers/RankController.php
 * Target: UI elements for basic form
   * Lead: Brendon
-  * bjt2p3_sprint2: 981a0b39713e4794d9e5cd2db1ffedf515b8a717
+  * bjt2p3_sprint2: [981a0b39713e4794d9e5cd2db1ffedf515b8a717](https://github.com/lawgorithm/swe-group-b/commit/981a0b39713e4794d9e5cd2db1ffedf515b8a717)
   * Drill-down tasks:
      * Accept post request from form - Brendon
      * Input validation and checking - Brendon
      * Clean up form style - Brendon
      * Add CSRF token to form- Brendon
-  * Diff link with CSS, HTML, Routes, and Controller
-      https://github.com/lawgorithm/swe-group-b/commit/981a0b39713e4794d9e5cd2db1ffedf515b8a717#diff-60fa4c996fba63e5f00bd58e844a960e
 
 Testing
 * Target: Add basic tests for all routes
   * Lead: Brendon
-  * bjt2p3_sprint2: b9b1ff242254e60f003e617ec0aecacc6d1da216
+  * bjt2p3_sprint2: [b9b1ff242254e60f003e617ec0aecacc6d1da216](https://github.com/lawgorithm/swe-group-b/commit/b9b1ff242254e60f003e617ec0aecacc6d1da216)
   * Drill-down tasks:
      * Test Form get and post - Brendon
      * Test Rank get - Brendon & Jackson
