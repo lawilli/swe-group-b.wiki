@@ -31,6 +31,7 @@ Database
     Tim - Added to database seeding, adding diversity, creating seed data for relevant test cases. Work on DDL and queries.
     
     laidlawt_sprint2: [ff13cc1724a40aece114d8002cf6ce8f92f34595](https://github.com/lawgorithm/swe-group-b/commit/ff13cc1724a40aece114d8002cf6ce8f92f34595#diff-ea76d332682cd97dc7eb9ac31748a8b4)
+    [f2ef6e935380ba8cd68cc7ab1f9e3d5bc4e5f68e](https://github.com/lawgorithm/swe-group-b/commit/f2ef6e935380ba8cd68cc7ab1f9e3d5bc4e5f68e#diff-3807f72c50457447a4482e665f4b82dc)
 
 User Interface
 * Target: UI elements for admin - ranking page
