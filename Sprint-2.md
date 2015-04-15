@@ -26,7 +26,7 @@ Database
 
     Ryan - Develop queries to pull data from the application form and insert them into the database.
     
-    Rmixv8-sprint2: [03773b4b670f8d96581564a2d9d2bdc602e6eb45#diff-93bc3c03503d8768cf7cc1e39ce16fcb](https://github.com/lawgorithm/swe-group-b/commit/03773b4b670f8d96581564a2d9d2bdc602e6eb45#diff-93bc3c03503d8768cf7cc1e39ce16fcb)
+    Rmixv8-sprint2: [03773b4b670f8d96581564a2d9d2bdc602e6eb45](https://github.com/lawgorithm/swe-group-b/commit/03773b4b670f8d96581564a2d9d2bdc602e6eb45#diff-93bc3c03503d8768cf7cc1e39ce16fcb)
     
     Tim - Added to database seeding, adding diversity, creating seed data for relevant test cases. Work on DDL and queries.
     
@@ -35,7 +35,7 @@ Database
 User Interface
 * Target: UI elements for admin - ranking page
    * Jackson: created ranking page
-   * jn9qc_sprint2 link and hash: [b895e8afd3f9db7224d17123a27448615815aee5#diff-042d8d2ecffabdfb1e97adc61e6907d7](https://github.com/lawgorithm/swe-group-b/commit/b895e8afd3f9db7224d17123a27448615815aee5#diff-042d8d2ecffabdfb1e97adc61e6907d7)
+   * jn9qc_sprint2 link and hash: [b895e8afd3f9db7224d17123a27448615815aee5](https://github.com/lawgorithm/swe-group-b/commit/b895e8afd3f9db7224d17123a27448615815aee5#diff-042d8d2ecffabdfb1e97adc61e6907d7)
 * Target: UI elements for basic form
   * Lead: Brendon
   * bjt2p3_sprint2: [981a0b39713e4794d9e5cd2db1ffedf515b8a717](https://github.com/lawgorithm/swe-group-b/commit/981a0b39713e4794d9e5cd2db1ffedf515b8a717)
