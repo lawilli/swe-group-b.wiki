@@ -60,4 +60,4 @@ Testing
 
 Documentation
 * Target: Update Web design page
-   * Link: https://github.com/lawgorithm/swe-group-b/wiki/Web-UI-Layout
+   * Hash Link: [74ff4bbb829c3b175e7ac0d5ec25d4a14742efd5] (https://github.com/lawgorithm/swe-group-b/wiki/Web-UI-Layout/74ff4bbb829c3b175e7ac0d5ec25d4a14742efd5)
