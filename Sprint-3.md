@@ -43,6 +43,7 @@ Database
 
     Tim - Revise types and sizes in database tables, generate seed data for test cases.
     [6eed27704155575dc5d87f7ece5d041cd631a0fe] (https://github.com/lawgorithm/swe-group-b/commit/6eed27704155575dc5d87f7ece5d041cd631a0fe)
+    [7f7e703f676992e5d206652df5923cd07126c1e7] (https://github.com/lawgorithm/swe-group-b/commit/7f7e703f676992e5d206652df5923cd07126c1e7)
 
 UI
 * Target: UI elements for admin, advisor(s)
