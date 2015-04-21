@@ -43,6 +43,7 @@ UI
 
     Brendon - Finalize UI elements for applicant form.
     bjt2p3_sprint3: [dd66de280ddec3e5d4d68769b0fc9d46fe2c3cfe] (https://github.com/lawgorithm/swe-group-b/commit/dd66de280ddec3e5d4d68769b0fc9d46fe2c3cfe)
+
     Jake - Finalize login and authentication functionality
 
 Testing
