@@ -25,6 +25,7 @@ Database
     Lawrence - Create migrations in order to create database tables within laravel
 
     Jackson - Create models to insert, access and update data within laravel
+    jn9qc_sprint3: (679f8b8ce5359d42399a8c82c9c4d64d64ec8308)[https://github.com/lawgorithm/swe-group-b/commit/679f8b8ce5359d42399a8c82c9c4d64d64ec8308]
 
     Ryan - Finish and test queries to pull data from the web form and insert into database tables.
 
@@ -45,4 +46,3 @@ Testing
 Documentation
 * Target: Document test cases & usage, Update Web UI
     Jackson - 
-
