@@ -42,6 +42,7 @@ UI
     Note: accidentally pushed in vagrant virtual machine so username shows up as 'vagrant' but it was jn9qc_sprint3
 
     Brendon - Finalize UI elements for applicant form. 
+
     bjt2p3_sprint3: [dd66de280ddec3e5d4d68769b0fc9d46fe2c3cfe] (https://github.com/lawgorithm/swe-group-b/commit/dd66de280ddec3e5d4d68769b0fc9d46fe2c3cfe)
 
     Jake - Finalize login and authentication functionality
@@ -50,6 +51,7 @@ Testing
 * Target: Create Unit Test cases
     
     Brendon - Continue to add tests for all routes. 
+
     bjt2p3_sprint3: [0b5979e34d5af85f0e5220c0d163b744be9c3a41] (https://github.com/lawgorithm/swe-group-b/blob/0b5979e34d5af85f0e5220c0d163b744be9c3a41/tests/AuthTest.php)
 
     Tim - Add tests for Applicant and Admin user cases.
