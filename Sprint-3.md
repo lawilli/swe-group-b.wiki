@@ -24,6 +24,15 @@ Database
 * Target: Finalize DML & DDL
     
     Lawrence - Create migrations in order to create database tables within laravel
+    lmwv2c-sprint-3:
+    [7187214008ba288d0683fcf515be31803666b09b](https://github.com/lawgorithm/swe-group-b/commit/7187214008ba288d0683fcf515be31803666b09b)
+    [ee1104d7dce0a6149603b857dea6b944333501dc](https://github.com/lawgorithm/swe-group-b/commit/ee1104d7dce0a6149603b857dea6b944333501dc)
+    [33085fdace49aad2cd2dcee353c8e5a6fbd621ac](https://github.com/lawgorithm/swe-group-b/commit/33085fdace49aad2cd2dcee353c8e5a6fbd621ac)
+    [8b2b78b3b238b32eee14e7c313f120f08e0cdc6f](https://github.com/lawgorithm/swe-group-b/commit/8b2b78b3b238b32eee14e7c313f120f08e0cdc6f)
+    [c1bb868af17b2c1f86a5c6cbb3cad157a6a1daf7](https://github.com/lawgorithm/swe-group-b/commit/c1bb868af17b2c1f86a5c6cbb3cad157a6a1daf7)
+    [493e4c1cb86b3917cd7d4ac542dae26bd6d605a7](https://github.com/lawgorithm/swe-group-b/commit/493e4c1cb86b3917cd7d4ac542dae26bd6d605a7)
+    [8ff144a60ea8b38abd5d53b8896998244931ddd7](https://github.com/lawgorithm/swe-group-b/commit/8ff144a60ea8b38abd5d53b8896998244931ddd7)
+    
 
     Jackson - Create models to insert, access and update data within laravel
     jn9qc_sprint3: [679f8b8ce5359d42399a8c82c9c4d64d64ec8308](https://github.com/lawgorithm/swe-group-b/commit/679f8b8ce5359d42399a8c82c9c4d64d64ec8308)
