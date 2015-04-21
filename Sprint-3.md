@@ -42,7 +42,7 @@ UI
     Note: accidentally pushed in vagrant virtual machine so username shows up as 'vagrant' but it was jn9qc_sprint3
 
     Brendon - Finalize UI elements for applicant form.
-
+    bjt2p3_sprint3: [dd66de280ddec3e5d4d68769b0fc9d46fe2c3cfe] (https://github.com/lawgorithm/swe-group-b/commit/dd66de280ddec3e5d4d68769b0fc9d46fe2c3cfe)
     Jake - Finalize login and authentication functionality
 
 Testing
