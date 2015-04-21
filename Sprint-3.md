@@ -22,6 +22,7 @@ General
 
 Database
 * Target: Finalize DML & DDL
+    
     Lawrence - Create migrations in order to create database tables within laravel
 
     Jackson - Create models to insert, access and update data within laravel
