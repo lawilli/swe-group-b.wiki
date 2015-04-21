@@ -33,6 +33,7 @@ Database
     Ryan - Finish and test queries to pull data from the web form and insert into database tables.
 
     Tim - Revise types and sizes in database tables, generate seed data for test cases.
+    [6eed27704155575dc5d87f7ece5d041cd631a0fe] (https://github.com/lawgorithm/swe-group-b/commit/6eed27704155575dc5d87f7ece5d041cd631a0fe)
 
 UI
 * Target: UI elements for admin, advisor(s)
