@@ -35,7 +35,8 @@ Database
 
 UI
 * Target: UI elements for admin, advisor(s)
-    Jackson - Create UI elements for admin and ranking pages.
+    Jackson - Started database integration for ranking page. Added database insert functionality for form.
+    jn9qc_sprint3: [7a8bd8edb1af84651b7f00ee0f3bce6910317f51](https://github.com/lawgorithm/swe-group-b/commit/7a8bd8edb1af84651b7f00ee0f3bce6910317f51)
 
     Brendon - Finalize UI elements for applicant form.
 
