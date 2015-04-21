@@ -43,6 +43,8 @@ UI
 
     Brendon - Finalize UI elements for applicant form.
 
+    Jake - Finalize login and authentication functionality
+
 Testing
 * Target: Create Unit Test cases
     Brendon - Continue to add tests for all routes.
