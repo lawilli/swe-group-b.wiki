@@ -26,6 +26,7 @@ Database
 
     Jackson - Create models to insert, access and update data within laravel
     jn9qc_sprint3: [679f8b8ce5359d42399a8c82c9c4d64d64ec8308](https://github.com/lawgorithm/swe-group-b/commit/679f8b8ce5359d42399a8c82c9c4d64d64ec8308)
+           [7a8bd8edb1af84651b7f00ee0f3bce6910317f51](https://github.com/lawgorithm/swe-group-b/commit/7a8bd8edb1af84651b7f00ee0f3bce6910317f51)
     Note: accidentally pushed in vagrant virtual machine so username shows up as 'vagrant' but it was jn9qc_sprint3
 
     Ryan - Finish and test queries to pull data from the web form and insert into database tables.
