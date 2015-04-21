@@ -50,6 +50,7 @@ Testing
     
     Brendon - Continue to add tests for all routes.
     bjt2p3_sprint3: [0b5979e34d5af85f0e5220c0d163b744be9c3a41] (https://github.com/lawgorithm/swe-group-b/blob/0b5979e34d5af85f0e5220c0d163b744be9c3a41/tests/AuthTest.php)
+
     Tim - Add tests for Applicant and Admin user cases.
 
 Documentation
