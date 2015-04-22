@@ -55,8 +55,8 @@ UI
 
     Brendon - Finalize UI elements for applicant form. bjt2p3_sprint3: [dd66de280ddec3e5d4d68769b0fc9d46fe2c3cfe] (https://github.com/lawgorithm/swe-group-b/commit/dd66de280ddec3e5d4d68769b0fc9d46fe2c3cfe)
 
-    Jake - Finalize login and authentication functionality
-
+    Jake - Create the Users Welcome page. jpvc4_sprint3: [a64423d98d5754863a51187cf5048d865d06a456] (https://github.com/lawgorithm/swe-group-b/commit/a64423d98d5754863a51187cf5048d865d06a456)
+    Jake - Create UI for feedback form.
 Testing
 * Target: Create Unit Test cases
     
