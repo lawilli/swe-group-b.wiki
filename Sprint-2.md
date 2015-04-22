@@ -52,6 +52,14 @@ User Interface
      * Clean up form style - Brendon
      * Add CSRF token to form- Brendon
 
+* Target: Authentication/Redirection of pages
+  *Lead: Jake
+  *jpvc4_sprint2: [d8ed60f4b8d721f40a37d9cd7137f1b4b5d3e82c] (https://github.com/lawgorithm/swe-group-b/commit/d8ed60f4b8d721f40a37d9cd7137f1b4b5d3e82c)
+  * Drill-down task:
+     * Implement laravel authentication system
+     * Redirect header tabs to appropriate page
+     * Fixed multiple tabs opening when clicking
+
 Testing
 * Target: Add basic tests for all routes
   * Lead: Brendon
