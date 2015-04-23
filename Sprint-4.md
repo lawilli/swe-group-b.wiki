@@ -6,12 +6,12 @@ Place and Time: Engineering Library Room H 5pm 4/20/15
 
 In attendance:
 
-Ian Howell
-Ryan Iffrig
-Timothy Laidlaw
-Jackson Nowotny
-Jake Parham
-Larwence Williams
-Brendon Tiszka
+* Ian Howell
+* Ryan Iffrig
+* Timothy Laidlaw
+* Jackson Nowotny
+* Jake Parham
+* Larwence Williams 
+* Brendon Tiszka
 
 Sprint milestone targets:
