@@ -21,6 +21,8 @@ General
 
 Database
   * Target:
+Ryan - seeded database for multiple tables - applicant, applicant course, etc.
+rmixv8-sprint4- 79471ec048e32b951361c80c5d2f0c513d19fc22, 231a6a252c4d7c1db0144bdcad87e63ae1581446, e1d40350c8820330d6a783f5be8f01bcf6726946, 56606fa221e3bd74e62a3dcfc12bbc28d4eefe6c
 
 UI
   * Target:
@@ -30,4 +32,3 @@ Testing
 
 Documentation
   * Target:
-
