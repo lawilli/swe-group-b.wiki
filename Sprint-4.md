@@ -18,12 +18,16 @@ Sprint milestone targets:
 
 General
   * Target:
+
 Database
   * Target:
+
 UI
   * Target:
+
 Testing
   * Target:
+
 Documentation
   * Target:
 
