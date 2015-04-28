@@ -43,8 +43,7 @@ bjt2p3_sprint4- https://github.com/lawgorithm/swe-group-b/commit/1e6429d1cb312e4
 
   * Target: Jackson - Add paw print to registrations, have login check paw print instead of email
 
-     jn9qc_sprint4: [e2177727f79a755dca4b01632c9449f3465a6f6](https://github.com/lawgorithm/swe-group-   b/commit/e2177727f79a755dca4b01632c9449f3465a6f68)
-     [991006122f73b178517ee4b1c6a003f21af43eca](https://github.com/lawgorithm/swe-group-b/commit/991006122f73b178517ee4b1c6a003f21af43eca)
+     jn9qc_sprint4: [991006122f73b178517ee4b1c6a003f21af43eca](https://github.com/lawgorithm/swe-group-b/commit/991006122f73b178517ee4b1c6a003f21af43eca)
      [daa447e9724f4d6902f3c44cae29b9d6b61add13](https://github.com/lawgorithm/swe-group-b/commit/daa447e9724f4d6902f3c44cae29b9d6b61add13)
 
   * Target: Jackson - Styled rank page, setup up rank page to pull applicants from database
