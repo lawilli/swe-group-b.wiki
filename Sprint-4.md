@@ -39,7 +39,7 @@ rmixv8-sprint4-
 UI
   * Target:
 Brendon - Clean up application form, add formatting and input validation
-bjt2p3_sprint4- https://github.com/lawgorithm/swe-group-b/commit/1e6429d1cb312e480c9565035fb522573d9e6146
+bjt2p3_sprint4- [1e6429d1cb312e480c9565035fb522573d9e6146](https://github.com/lawgorithm/swe-group-b/commit/1e6429d1cb312e480c9565035fb522573d9e6146)
 
   * Target: Jackson - Add paw print to registrations, have login check paw print instead of email
 
@@ -53,10 +53,10 @@ bjt2p3_sprint4- https://github.com/lawgorithm/swe-group-b/commit/1e6429d1cb312e4
 Testing
   * Target:
 Tim - Added additional reference tests
-https://github.com/lawgorithm/swe-group-b/commit/b6006d5ac4a59daffbd8e52d9661127a406e380c
+[b6006d5ac4a59daffbd8e52d9661127a406e380c](https://github.com/lawgorithm/swe-group-b/commit/b6006d5ac4a59daffbd8e52d9661127a406e380c)
 
 
 Documentation
   * Target:
 Tim - Added comments and usages to migrations, some changes to seed
-https://github.com/lawgorithm/swe-group-b/commit/6c44c4ec33012028e964508abe77221d052b9252
+[6c44c4ec33012028e964508abe77221d052b9252](https://github.com/lawgorithm/swe-group-b/commit/6c44c4ec33012028e964508abe77221d052b9252)
