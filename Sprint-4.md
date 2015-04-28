@@ -17,7 +17,9 @@ In attendance:
 Sprint milestone targets:
 
 General
-  * Target:
+  * Target: Jackson - added checks for role of user to disallow certain users from accessing certain sections
+
+   jn9qc_sprint4: [ff895041623c28627ac365b756a27f324d7cb283](https://github.com/lawgorithm/swe-group-b/commit/ff895041623c28627ac365b756a27f324d7cb283)
 
 Database
   * Target:
@@ -30,7 +32,7 @@ https://github.com/lawgorithm/swe-group-b/commit/79471ec048e32b951361c80c5d2f0c5
    jn9qc_sprint4: [6535a93b171e17ad814283c21039e71a736576ff](https://github.com/lawgorithm/swe-group-b/commit/6535a93b171e17ad814283c21039e71a736576ff)
             [1700c6ea99fa9c5c75e945eb8b83e786462dd2ef](https://github.com/lawgorithm/swe-group-b/commit/1700c6ea99fa9c5c75e945eb8b83e786462dd2ef)
 
-  * Target: Jackson - setup up form to submit all data to database tables
+  * Target: Jackson - setup up form to submit all data to database tables, also updated form to pull course list from database
 
    jn9qc_sprint4: [352b0a8df6d426de151d794f9ef0cfb26edfde15](https://github.com/lawgorithm/swe-group-b/commit/352b0a8df6d426de151d794f9ef0cfb26edfde15)
 
