@@ -31,5 +31,8 @@ UI
 Testing
   * Target:
 
+
 Documentation
   * Target:
+Tim - Added comments and usages to migrations, some changes to seed
+https://github.com/lawgorithm/swe-group-b/commit/6c44c4ec33012028e964508abe77221d052b9252
