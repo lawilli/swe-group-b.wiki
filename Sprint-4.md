@@ -27,7 +27,7 @@ https://github.com/lawgorithm/swe-group-b/commit/79471ec048e32b951361c80c5d2f0c5
 
   * Target: Jackson - fixed and added models needed for database inserting and updating
       
-   jn9qc_sprint4: [6535a93b171e17ad814283c21039e71a736576ff](https://github.com/lawgorithm/swe-group-b/commit/6535a93b171e17ad814283c21039e71a736576ff
+   jn9qc_sprint4: [6535a93b171e17ad814283c21039e71a736576ff](https://github.com/lawgorithm/swe-group-b/commit/6535a93b171e17ad814283c21039e71a736576ff)
             [1700c6ea99fa9c5c75e945eb8b83e786462dd2ef](https://github.com/lawgorithm/swe-group-b/commit/1700c6ea99fa9c5c75e945eb8b83e786462dd2ef)
 
 UI
