@@ -25,6 +25,11 @@ Ryan - seeded database for multiple tables - applicant, applicant course, etc.
 rmixv8-sprint4- 
 https://github.com/lawgorithm/swe-group-b/commit/79471ec048e32b951361c80c5d2f0c513d19fc22, https://github.com/lawgorithm/swe-group-b/commit/231a6a252c4d7c1db0144bdcad87e63ae1581446, https://github.com/lawgorithm/swe-group-b/commit/e1d40350c8820330d6a783f5be8f01bcf6726946, https://github.com/lawgorithm/swe-group-b/commit/56606fa221e3bd74e62a3dcfc12bbc28d4eefe6c
 
+  * Target: Jackson - fixed and added models needed for database inserting and updating
+      jn9qc_sprint4: [6535a93b171e17ad814283c21039e71a736576ff](https://github.com/lawgorithm/swe-group-b/commit/6535a93b171e17ad814283c21039e71a736576ff)
+
+[1700c6ea99fa9c5c75e945eb8b83e786462dd2ef](https://github.com/lawgorithm/swe-group-b/commit/1700c6ea99fa9c5c75e945eb8b83e786462dd2ef)
+
 UI
   * Target:
 Brendon - Clean up application form, add formatting and input validation
