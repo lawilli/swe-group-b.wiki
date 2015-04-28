@@ -30,6 +30,10 @@ https://github.com/lawgorithm/swe-group-b/commit/79471ec048e32b951361c80c5d2f0c5
    jn9qc_sprint4: [6535a93b171e17ad814283c21039e71a736576ff](https://github.com/lawgorithm/swe-group-b/commit/6535a93b171e17ad814283c21039e71a736576ff)
             [1700c6ea99fa9c5c75e945eb8b83e786462dd2ef](https://github.com/lawgorithm/swe-group-b/commit/1700c6ea99fa9c5c75e945eb8b83e786462dd2ef)
 
+  * Target: Jackson - setup up form to submit all data to database tables
+
+   jn9qc_sprint4: [352b0a8df6d426de151d794f9ef0cfb26edfde15](https://github.com/lawgorithm/swe-group-b/commit/352b0a8df6d426de151d794f9ef0cfb26edfde15)
+
 UI
   * Target:
 Brendon - Clean up application form, add formatting and input validation
@@ -39,6 +43,7 @@ bjt2p3_sprint4- https://github.com/lawgorithm/swe-group-b/commit/1e6429d1cb312e4
 
      jn9qc_sprint4: [e2177727f79a755dca4b01632c9449f3465a6f6](https://github.com/lawgorithm/swe-group-   b/commit/e2177727f79a755dca4b01632c9449f3465a6f68)
      [991006122f73b178517ee4b1c6a003f21af43eca](https://github.com/lawgorithm/swe-group-b/commit/991006122f73b178517ee4b1c6a003f21af43eca)
+     [daa447e9724f4d6902f3c44cae29b9d6b61add13](https://github.com/lawgorithm/swe-group-b/commit/daa447e9724f4d6902f3c44cae29b9d6b61add13)
 
 Testing
   * Target:
