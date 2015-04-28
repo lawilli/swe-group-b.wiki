@@ -27,6 +27,8 @@ https://github.com/lawgorithm/swe-group-b/commit/79471ec048e32b951361c80c5d2f0c5
 
 UI
   * Target:
+Brendon - Clean up application form, add formatting and input validation
+bjt2p3_sprint4- https://github.com/lawgorithm/swe-group-b/commit/1e6429d1cb312e480c9565035fb522573d9e6146
 
 Testing
   * Target:
