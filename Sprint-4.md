@@ -30,7 +30,7 @@ UI
 Brendon - Clean up application form, add formatting and input validation
 bjt2p3_sprint4- https://github.com/lawgorithm/swe-group-b/commit/1e6429d1cb312e480c9565035fb522573d9e6146
 
-   * Target: Jackson - Add paw print to registrations, have login check paw print instead of email
+  * Target: Jackson - Add paw print to registrations, have login check paw print instead of email
 
      jn9qc_sprint4: [e2177727f79a755dca4b01632c9449f3465a6f6](https://github.com/lawgorithm/swe-group-   b/commit/e2177727f79a755dca4b01632c9449f3465a6f68)
 
