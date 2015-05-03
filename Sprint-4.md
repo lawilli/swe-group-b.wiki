@@ -62,6 +62,9 @@ bjt2p3_sprint4- [1e6429d1cb312e480c9565035fb522573d9e6146](https://github.com/la
   
    jpvc4_sprint4: [bfdff54da69f202fe3a0b97c555ec3d1887220c0] (https://github.com/lawgorithm/swe-group-b/commit/bfdff54da69f202fe3a0b97c555ec3d1887220c0)
 
+  * Target: Jake - Create feature to allow admins to send automated emails to accepted students
+
+
 Testing
   * Target:
 Tim - Added additional reference tests
