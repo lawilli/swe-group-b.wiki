@@ -2,7 +2,7 @@ Welcome to the swe-group-b wiki!
 
 Deployment Link: http://openshiftyoubad-jpvc4.rhcloud.com
 
-NOTE: Link was http://sweworkspace-jpvc4.rhcloud.com but was changed when new openshift app was created with above username due to difficulties with openshift.
+NOTE: Link was http://sweworkspace-jpvc4.rhcloud.com but was changed when new openshift app was created with above URL due to difficulties with openshift.
 
 Sprint 1: https://github.com/lawgorithm/swe-group-b/wiki/Sprint-1
 
